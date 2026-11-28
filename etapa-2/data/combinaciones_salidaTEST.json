@@ -1,0 +1,1119 @@
+{
+    "combinaciones": [
+        {
+            "selecciones": [
+                {
+                    "curso": "CI0202",
+                    "area": "humanidades",
+                    "nombre": "inglés básico",
+                    "grupo": 1,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "EL2113",
+                    "area": "electronica",
+                    "nombre": "circuitos eléctricos en corriente continua",
+                    "grupo": 4,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2104",
+                    "area": "ciencias_naturales",
+                    "nombre": "cálculo superior",
+                    "grupo": 2,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CE2201",
+                    "area": "electronica",
+                    "nombre": "laboratorio de circuitos eléctricos",
+                    "grupo": 1,
+                    "creditos": 1,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2105",
+                    "area": "ciencias_naturales",
+                    "nombre": "ecuaciones diferenciales",
+                    "grupo": 1,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CS2303",
+                    "area": "humanidades",
+                    "nombre": "relaciones laborales",
+                    "grupo": 2,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "CI3203",
+                    "area": "humanidades",
+                    "nombre": "inglés especializado para ingenierías en computadores",
+                    "grupo": 1,
+                    "creditos": 2,
+                    "carreras": [
+                        "CE"
+                    ]
+                }
+            ],
+            "creditos_totales": 19
+        },
+        {
+            "selecciones": [
+                {
+                    "curso": "CI0202",
+                    "area": "humanidades",
+                    "nombre": "inglés básico",
+                    "grupo": 1,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "EL2113",
+                    "area": "electronica",
+                    "nombre": "circuitos eléctricos en corriente continua",
+                    "grupo": 4,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2104",
+                    "area": "ciencias_naturales",
+                    "nombre": "cálculo superior",
+                    "grupo": 2,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CE2201",
+                    "area": "electronica",
+                    "nombre": "laboratorio de circuitos eléctricos",
+                    "grupo": 1,
+                    "creditos": 1,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2105",
+                    "area": "ciencias_naturales",
+                    "nombre": "ecuaciones diferenciales",
+                    "grupo": 1,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CS2303",
+                    "area": "humanidades",
+                    "nombre": "relaciones laborales",
+                    "grupo": 2,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "CI3203",
+                    "area": "humanidades",
+                    "nombre": "inglés especializado para ingenierías en computadores",
+                    "grupo": 1,
+                    "creditos": 2,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "FI1102",
+                    "area": "ciencias_naturales",
+                    "nombre": "física general II",
+                    "grupo": 3,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                }
+            ],
+            "creditos_totales": 23
+        },
+        {
+            "selecciones": [
+                {
+                    "curso": "EL2113",
+                    "area": "electronica",
+                    "nombre": "circuitos eléctricos en corriente continua",
+                    "grupo": 2,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2104",
+                    "area": "ciencias_naturales",
+                    "nombre": "cálculo superior",
+                    "grupo": 6,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CE2201",
+                    "area": "electronica",
+                    "nombre": "laboratorio de circuitos eléctricos",
+                    "grupo": 2,
+                    "creditos": 1,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2105",
+                    "area": "ciencias_naturales",
+                    "nombre": "ecuaciones diferenciales",
+                    "grupo": 3,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CI3203",
+                    "area": "humanidades",
+                    "nombre": "inglés especializado para ingenierías en computadores",
+                    "grupo": 1,
+                    "creditos": 2,
+                    "carreras": [
+                        "CE"
+                    ]
+                }
+            ],
+            "creditos_totales": 15
+        },
+        {
+            "selecciones": [
+                {
+                    "curso": "CI0202",
+                    "area": "humanidades",
+                    "nombre": "inglés básico",
+                    "grupo": 2,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "MA2104",
+                    "area": "ciencias_naturales",
+                    "nombre": "cálculo superior",
+                    "grupo": 4,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CE2201",
+                    "area": "electronica",
+                    "nombre": "laboratorio de circuitos eléctricos",
+                    "grupo": 1,
+                    "creditos": 1,
+                    "carreras": [
+                        "CE"
+                    ]
+                }
+            ],
+            "creditos_totales": 7
+        },
+        {
+            "selecciones": [
+                {
+                    "curso": "CI0202",
+                    "area": "humanidades",
+                    "nombre": "inglés básico",
+                    "grupo": 1,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "EL2113",
+                    "area": "electronica",
+                    "nombre": "circuitos eléctricos en corriente continua",
+                    "grupo": 4,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2104",
+                    "area": "ciencias_naturales",
+                    "nombre": "cálculo superior",
+                    "grupo": 2,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CE2201",
+                    "area": "electronica",
+                    "nombre": "laboratorio de circuitos eléctricos",
+                    "grupo": 1,
+                    "creditos": 1,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2105",
+                    "area": "ciencias_naturales",
+                    "nombre": "ecuaciones diferenciales",
+                    "grupo": 1,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CS2303",
+                    "area": "humanidades",
+                    "nombre": "relaciones laborales",
+                    "grupo": 2,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "CI3203",
+                    "area": "humanidades",
+                    "nombre": "inglés especializado para ingenierías en computadores",
+                    "grupo": 2,
+                    "creditos": 2,
+                    "carreras": [
+                        "CE"
+                    ]
+                }
+            ],
+            "creditos_totales": 19
+        },
+        {
+            "selecciones": [
+                {
+                    "curso": "FI1102",
+                    "area": "ciencias_naturales",
+                    "nombre": "física general II",
+                    "grupo": 3,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "FI1202",
+                    "area": "ciencias_naturales",
+                    "nombre": "laboratorio de física general II",
+                    "grupo": 1,
+                    "creditos": 1,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2105",
+                    "area": "ciencias_naturales",
+                    "nombre": "ecuaciones diferenciales",
+                    "grupo": 2,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CS2303",
+                    "area": "humanidades",
+                    "nombre": "relaciones laborales",
+                    "grupo": 1,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "CE2201",
+                    "area": "electronica",
+                    "nombre": "laboratorio de circuitos eléctricos",
+                    "grupo": 1,
+                    "creditos": 1,
+                    "carreras": [
+                        "CE"
+                    ]
+                }
+            ],
+            "creditos_totales": 12
+        },
+        {
+            "selecciones": [
+                {
+                    "curso": "CI0202",
+                    "area": "humanidades",
+                    "nombre": "inglés básico",
+                    "grupo": 2,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "EL2113",
+                    "area": "electronica",
+                    "nombre": "circuitos eléctricos en corriente continua",
+                    "grupo": 1,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2104",
+                    "area": "ciencias_naturales",
+                    "nombre": "cálculo superior",
+                    "grupo": 3,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CE2201",
+                    "area": "electronica",
+                    "nombre": "laboratorio de circuitos eléctricos",
+                    "grupo": 2,
+                    "creditos": 1,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2105",
+                    "area": "ciencias_naturales",
+                    "nombre": "ecuaciones diferenciales",
+                    "grupo": 4,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CS2303",
+                    "area": "humanidades",
+                    "nombre": "relaciones laborales",
+                    "grupo": 3,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "CI3203",
+                    "area": "humanidades",
+                    "nombre": "inglés especializado para ingenierías en computadores",
+                    "grupo": 1,
+                    "creditos": 2,
+                    "carreras": [
+                        "CE"
+                    ]
+                }
+            ],
+            "creditos_totales": 19
+        },
+        {
+            "selecciones": [
+                {
+                    "curso": "CI0202",
+                    "area": "humanidades",
+                    "nombre": "inglés básico",
+                    "grupo": 4,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "EL2113",
+                    "area": "electronica",
+                    "nombre": "circuitos eléctricos en corriente continua",
+                    "grupo": 3,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2104",
+                    "area": "ciencias_naturales",
+                    "nombre": "cálculo superior",
+                    "grupo": 7,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2105",
+                    "area": "ciencias_naturales",
+                    "nombre": "ecuaciones diferenciales",
+                    "grupo": 5,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CS2303",
+                    "area": "humanidades",
+                    "nombre": "relaciones laborales",
+                    "grupo": 5,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "CE2201",
+                    "area": "electronica",
+                    "nombre": "laboratorio de circuitos eléctricos",
+                    "grupo": 1,
+                    "creditos": 1,
+                    "carreras": [
+                        "CE"
+                    ]
+                }
+            ],
+            "creditos_totales": 17
+        },
+        {
+            "selecciones": [
+                {
+                    "curso": "CI0202",
+                    "area": "humanidades",
+                    "nombre": "inglés básico",
+                    "grupo": 3,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "EL2113",
+                    "area": "electronica",
+                    "nombre": "circuitos eléctricos en corriente continua",
+                    "grupo": 2,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2104",
+                    "area": "ciencias_naturales",
+                    "nombre": "cálculo superior",
+                    "grupo": 1,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CE2201",
+                    "area": "electronica",
+                    "nombre": "laboratorio de circuitos eléctricos",
+                    "grupo": 3,
+                    "creditos": 1,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2105",
+                    "area": "ciencias_naturales",
+                    "nombre": "ecuaciones diferenciales",
+                    "grupo": 2,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CS2303",
+                    "area": "humanidades",
+                    "nombre": "relaciones laborales",
+                    "grupo": 4,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "CI3203",
+                    "area": "humanidades",
+                    "nombre": "inglés especializado para ingenierías en computadores",
+                    "grupo": 1,
+                    "creditos": 2,
+                    "carreras": [
+                        "CE"
+                    ]
+                }
+            ],
+            "creditos_totales": 19
+        },
+        {
+            "selecciones": [
+                {
+                    "curso": "CE1101",
+                    "area": "computacion",
+                    "nombre": "introducción a la programación",
+                    "grupo": 1,
+                    "creditos": 3,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2104",
+                    "area": "ciencias_naturales",
+                    "nombre": "cálculo superior",
+                    "grupo": 2,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2105",
+                    "area": "ciencias_naturales",
+                    "nombre": "ecuaciones diferenciales",
+                    "grupo": 1,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CS2303",
+                    "area": "humanidades",
+                    "nombre": "relaciones laborales",
+                    "grupo": 2,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "CI0202",
+                    "area": "humanidades",
+                    "nombre": "inglés básico",
+                    "grupo": 1,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                }
+            ],
+            "creditos_totales": 15
+        },
+        {
+            "selecciones": [
+                {
+                    "curso": "CI0202",
+                    "area": "humanidades",
+                    "nombre": "inglés básico",
+                    "grupo": 5,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "EL2113",
+                    "area": "electronica",
+                    "nombre": "circuitos eléctricos en corriente continua",
+                    "grupo": 1,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2104",
+                    "area": "ciencias_naturales",
+                    "nombre": "cálculo superior",
+                    "grupo": 4,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CE2201",
+                    "area": "electronica",
+                    "nombre": "laboratorio de circuitos eléctricos",
+                    "grupo": 2,
+                    "creditos": 1,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2105",
+                    "area": "ciencias_naturales",
+                    "nombre": "ecuaciones diferenciales",
+                    "grupo": 4,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CS2303",
+                    "area": "humanidades",
+                    "nombre": "relaciones laborales",
+                    "grupo": 1,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "CI3203",
+                    "area": "humanidades",
+                    "nombre": "inglés especializado para ingenierías en computadores",
+                    "grupo": 1,
+                    "creditos": 2,
+                    "carreras": [
+                        "CE"
+                    ]
+                }
+            ],
+            "creditos_totales": 19
+        },
+        {
+            "selecciones": [
+                {
+                    "curso": "FI1102",
+                    "area": "ciencias_naturales",
+                    "nombre": "física general II",
+                    "grupo": 1,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "FI1202",
+                    "area": "ciencias_naturales",
+                    "nombre": "laboratorio de física general II",
+                    "grupo": 2,
+                    "creditos": 1,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2104",
+                    "area": "ciencias_naturales",
+                    "nombre": "cálculo superior",
+                    "grupo": 2,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2105",
+                    "area": "ciencias_naturales",
+                    "nombre": "ecuaciones diferenciales",
+                    "grupo": 3,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CI0202",
+                    "area": "humanidades",
+                    "nombre": "inglés básico",
+                    "grupo": 2,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                }
+            ],
+            "creditos_totales": 15
+        },
+        {
+            "selecciones": [
+                {
+                    "curso": "MA2104",
+                    "area": "ciencias_naturales",
+                    "nombre": "cálculo superior",
+                    "grupo": 1,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2105",
+                    "area": "ciencias_naturales",
+                    "nombre": "ecuaciones diferenciales",
+                    "grupo": 1,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                }
+            ],
+            "creditos_totales": 8
+        },
+        {
+            "selecciones": [
+                {
+                    "curso": "FI1102",
+                    "area": "ciencias_naturales",
+                    "nombre": "física general II",
+                    "grupo": 9,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "FI1202",
+                    "area": "ciencias_naturales",
+                    "nombre": "laboratorio de física general II",
+                    "grupo": 2,
+                    "creditos": 1,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "EL2113",
+                    "area": "electronica",
+                    "nombre": "circuitos eléctricos en corriente continua",
+                    "grupo": 4,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CE2201",
+                    "area": "electronica",
+                    "nombre": "laboratorio de circuitos eléctricos",
+                    "grupo": 1,
+                    "creditos": 1,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CS2303",
+                    "area": "humanidades",
+                    "nombre": "relaciones laborales",
+                    "grupo": 3,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "CI3203",
+                    "area": "humanidades",
+                    "nombre": "inglés especializado para ingenierías en computadores",
+                    "grupo": 1,
+                    "creditos": 2,
+                    "carreras": [
+                        "CE"
+                    ]
+                }
+            ],
+            "creditos_totales": 14
+        },
+        {
+            "selecciones": [
+                {
+                    "curso": "EL2113",
+                    "area": "electronica",
+                    "nombre": "circuitos eléctricos en corriente continua",
+                    "grupo": 2,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2104",
+                    "area": "ciencias_naturales",
+                    "nombre": "cálculo superior",
+                    "grupo": 6,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2105",
+                    "area": "ciencias_naturales",
+                    "nombre": "ecuaciones diferenciales",
+                    "grupo": 2,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "FI1102",
+                    "area": "ciencias_naturales",
+                    "nombre": "física general II",
+                    "grupo": 9,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CI0202",
+                    "area": "humanidades",
+                    "nombre": "inglés básico",
+                    "grupo": 3,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "CS2303",
+                    "area": "humanidades",
+                    "nombre": "relaciones laborales",
+                    "grupo": 4,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                }
+            ],
+            "creditos_totales": 20
+        },
+        {
+            "selecciones": [
+                {
+                    "curso": "CI0202",
+                    "area": "humanidades",
+                    "nombre": "inglés básico",
+                    "grupo": 1,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "EL2113",
+                    "area": "electronica",
+                    "nombre": "circuitos eléctricos en corriente continua",
+                    "grupo": 5,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2104",
+                    "area": "ciencias_naturales",
+                    "nombre": "cálculo superior",
+                    "grupo": 2,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CE2201",
+                    "area": "electronica",
+                    "nombre": "laboratorio de circuitos eléctricos",
+                    "grupo": 1,
+                    "creditos": 1,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2105",
+                    "area": "ciencias_naturales",
+                    "nombre": "ecuaciones diferenciales",
+                    "grupo": 1,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CS2303",
+                    "area": "humanidades",
+                    "nombre": "relaciones laborales",
+                    "grupo": 2,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                },
+                {
+                    "curso": "CI3203",
+                    "area": "humanidades",
+                    "nombre": "inglés especializado para ingenierías en computadores",
+                    "grupo": 1,
+                    "creditos": 2,
+                    "carreras": [
+                        "CE"
+                    ]
+                }
+            ],
+            "creditos_totales": 19
+        },
+        {
+            "selecciones": [
+                {
+                    "curso": "MA2104",
+                    "area": "ciencias_naturales",
+                    "nombre": "cálculo superior",
+                    "grupo": 2,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2105",
+                    "area": "ciencias_naturales",
+                    "nombre": "ecuaciones diferenciales",
+                    "grupo": 1,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CI3203",
+                    "area": "humanidades",
+                    "nombre": "inglés especializado para ingenierías en computadores",
+                    "grupo": 1,
+                    "creditos": 2,
+                    "carreras": [
+                        "CE"
+                    ]
+                }
+            ],
+            "creditos_totales": 10
+        },
+        {
+            "selecciones": [
+                {
+                    "curso": "MA2105",
+                    "area": "ciencias_naturales",
+                    "nombre": "ecuaciones diferenciales",
+                    "grupo": 1,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2105",
+                    "area": "ciencias_naturales",
+                    "nombre": "ecuaciones diferenciales",
+                    "grupo": 2,
+                    "creditos": 4,
+                    "carreras": [
+                        "ME",
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "MA2104",
+                    "area": "ciencias_naturales",
+                    "nombre": "cálculo superior",
+                    "grupo": 2,
+                    "creditos": 4,
+                    "carreras": [
+                        "CE"
+                    ]
+                },
+                {
+                    "curso": "CI0202",
+                    "area": "humanidades",
+                    "nombre": "inglés básico",
+                    "grupo": 1,
+                    "creditos": 2,
+                    "carreras": [
+                        "ME"
+                    ]
+                }
+            ],
+            "creditos_totales": 14
+        }
+    ]
+}

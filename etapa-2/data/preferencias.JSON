@@ -1,10 +1,10 @@
 {
-  "creditos_minimos": 8,
-  "creditos_maximos": 15,
+  "creditos_minimos": 10,
+  "creditos_maximos": 19,
   "cursos_interes": [
     {
       "codigo_curso": "CI0202",
-      "grupos_interes": [1, 2]
+      "grupos_interes": [1, 2, 3, 4, 5]
     },
     {
       "codigo_curso": "FI1102",
@@ -16,15 +16,27 @@
     },
     {
       "codigo_curso": "MA2105",
-      "grupos_interes": [1, 2]
+      "grupos_interes": [1, 2, 3, 4, 5]
     },
     {
       "codigo_curso": "MA2104",
-      "grupos_interes": [2, 7]
+      "grupos_interes": [2, 7, 6, 4, 1]
     },
     {
       "codigo_curso": "EL2113",
-      "grupos_interes": [4, 2]
+      "grupos_interes": [4, 2, 3, 1]
+    },
+    {
+      "codigo_curso": "CE2201",
+      "grupos_interes": [1, 2]
+    },
+    {
+      "codigo_curso": "CS2303",
+      "grupos_interes": [1, 2, 3, 4, 5]
+    },
+    {
+      "codigo_curso": "CI3203",
+      "grupos_interes": [1]
     }
   ]
 }
