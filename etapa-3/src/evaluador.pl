@@ -2,7 +2,8 @@
 :- module(evaluador, [
     cumple_balance/1,
     cumple_area/1,
-    cumple_incompatibilidad/1
+    cumple_incompatibilidad/1,
+    son_incompatibles/2
 ]).
 
 :- use_module('politicas.pl').
@@ -52,12 +53,22 @@ cumple_area(combinacion(_, Cursos, _)) :-
     ).
 
 
+% son_incompatibles(?Curso1, ?Curso2)
+% La relacion es simetrica, no importa en que orden se declaro el par.
+% Sirve en varios modos, para preguntar si dos cursos son incompatibles,
+% para buscar con que cursos es incompatible uno, o para listar todos los pares.
+son_incompatibles(Curso1, Curso2) :-
+    incompatible(Curso1, Curso2).
+son_incompatibles(Curso1, Curso2) :-
+    incompatible(Curso2, Curso1).
+
+
 % Revisa que no se matriculen dos cursos incompatibles juntos.
 cumple_incompatibilidad(combinacion(_, Cursos, _)) :-
     \+ (
-        incompatible(Codigo1, Codigo2),
-        member(curso(Curso1, _, _, _, _), Cursos),
-        mismo_valor(Curso1, Codigo1),
-        member(curso(Curso2, _, _, _, _), Cursos),
-        mismo_valor(Curso2, Codigo2)
+        member(curso(Dato1, _, _, _, _), Cursos),
+        member(curso(Dato2, _, _, _, _), Cursos),
+        mismo_valor(Dato1, Codigo1),
+        mismo_valor(Dato2, Codigo2),
+        son_incompatibles(Codigo1, Codigo2)
     ).
