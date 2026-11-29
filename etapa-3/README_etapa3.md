@@ -17,6 +17,7 @@ Pruebas:
 
 ```
 swipl etapa-3/test/testCarga.pl
+swipl etapa-3/test/testEvaluador.pl
 swipl etapa-3/test/testRazonExportar.pl
 ```
 
@@ -67,13 +68,60 @@ swipl etapa-3/test/testRazonExportar.pl
 
   Los creditos de un curso compartido entre CE y ME se reparten en partes iguales entre sus carreras, por ejemplo MA2105 de 4 creditos le aporta 2 a cada una. Asi los porcentajes siempre suman 100%. Si se sumaran completos a ambas carreras, una combinacion solo de cursos compartidos quedaria en 100% para las dos y se rechazaria sin estar cargada hacia ninguna.
 
-- **Pares de cursos incompatibles**   
+- **Pares de cursos incompatibles**
+
+  Se declararon dos pares en politicas.pl. EL2113 (circuitos en corriente continua) con FI1102 (fisica general II), porque circuitos se apoya en la electricidad y el magnetismo que se ven en fisica II, y llevarlos juntos obliga a ver circuitos sin esa base completa. FI1102 con MA2105 (ecuaciones diferenciales), porque son dos cursos pesados del mismo nivel que comparten las dos carreras, y llevarlos juntos carga demasiado el semestre. La relacion es simetrica, se declara una sola vez cada par y `son_incompatibles/2` la revisa en los dos sentidos.
+
+- **Orden de las reglas y razon de rechazo**
+
+  `evaluar/3` revisa las reglas en este orden, balance entre carreras, limite por area e incompatibilidad. Cada clausula usa negacion por falla (`\+`) para preguntar si la regla no se cumple, y si es asi reporta esa razon y corta con `!`, para que el backtracking no pruebe las clausulas siguientes y cada combinacion tenga un solo resultado. Se puso primero el balance porque mira la combinacion completa, luego el area que mira grupos de cursos, y al final la incompatibilidad que mira pares especificos.
 
 - **Caso donde el orden de las reglas cambia la razón reportada**
+
+  La combinacion CE1101, CE1103, CE1106 y CE2103 tiene solo cursos de CE, entonces CE queda en 100%, y los cuatro son del area software, mas que el maximo de 3. Rompe dos reglas a la vez. Con el orden actual se reporta `balance_carreras`. Si el limite por area se revisara primero, la razon reportada seria `limite_area`. Este caso esta en `testRazonExportar.pl`.
+
+- **Formato de salida**
+
+  Se uso JSON porque es el mismo formato que usan las etapas 1 y 2, y la etapa 4 lo puede leer facilmente con una libreria. Por cada combinacion se exporta el id, los pares curso y grupo, si cumple y la razon. Ademas se agregaron los creditos totales para no tener que recalcularlos despues. Cuando una combinacion cumple, la razon se exporta como `null`.
+
+  ```json
+  {"id": 2, "pares": [{"curso": "MA2104", "grupo": 7}], "creditos_totales": 4, "cumple": false, "razon": "balance_carreras"}
+  ```
 
 - **Caso limite real**
 
   Una combinacion solo con cursos compartidos, como MA2105 y FI1101. Sumando los creditos completos quedaria en 100% para CE y ME y se rechazaria por balance. Con el reparto en partes iguales queda en 50% y 50%, y cumple con el maximo de 70%.
 
 ## Representación de datos y predicados principales
- 
+
+- `combinacion(Id, Cursos, CreditosTotales)` y `curso(Codigo, Grupo, Creditos, Carreras, Area)`, los terminos que arma carga.pl.
+- `cumple_balance/1`, `cumple_area/1` y `cumple_incompatibilidad/1`, las tres reglas, cada una recibe una combinacion y usa los hechos de politicas.pl.
+- `evaluar(+Combinacion, -Cumple, -Razon)`, da `true` y `ninguna` si la combinacion cumple, o `false` y la primera regla violada.
+- `evaluar_todas(+Combinaciones, -Resultados)`, en main.pl, usa `findall` y backtracking sobre `consultar_combinacion/2` para evaluar todas sin usar assert ni variables globales.
+- `exportar_resultados(+Resultados)`, escribe los resultados en `etapa-3/data/resultados.json`.
+
+**Predicado usable en mas de un modo, `son_incompatibles(?Curso1, ?Curso2)`**
+
+Con los dos argumentos dados verifica si dos cursos son incompatibles, sin importar el orden en que se declaro el par.
+
+```
+?- son_incompatibles('MA2105', 'FI1102').
+true.
+```
+
+Con el segundo argumento libre busca con que cursos es incompatible uno.
+
+```
+?- son_incompatibles('FI1102', X).
+X = 'MA2105' ;
+X = 'EL2113'.
+```
+
+Con los dos libres lista todos los pares en ambos sentidos.
+
+```
+?- son_incompatibles(A, B).
+A = 'EL2113', B = 'FI1102' ;
+A = 'FI1102', B = 'MA2105' ;
+...
+```
