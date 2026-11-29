@@ -2,7 +2,8 @@
 % swipl etapa-3/test/testRazonExportar.pl
 %
 % Las combinaciones se arman a mano con los valores actuales de politicas.pl,
-% maximo 70% por carrera, maximo 2 cursos por area, MA2105 y MA2104 incompatibles.
+% maximo 70% por carrera, maximo 3 cursos por area, EL2113 con FI1102 y
+% FI1102 con MA2105 incompatibles.
 % Los textos van como strings porque asi los entrega carga.pl al leer el JSON.
 
 :- use_module('../src/razon.pl').
@@ -30,26 +31,27 @@ solo_ce(combinacion(2, [
     curso("EL2113", 4, 4, ["CE"], "electronica")
 ], 7)).
 
-% Cursos compartidos, balance 50% y 50%, pero 3 cursos de la misma area.
-tres_de_un_area(combinacion(3, [
+% Cursos compartidos, balance 50% y 50%, pero 4 cursos de la misma area.
+cuatro_de_un_area(combinacion(3, [
     curso("FI1101", 5, 3, ["CE", "ME"], "ciencias_naturales"),
     curso("MA1103", 9, 4, ["CE", "ME"], "ciencias_naturales"),
-    curso("QU1106", 2, 3, ["CE", "ME"], "ciencias_naturales")
-], 10)).
+    curso("QU1106", 2, 3, ["CE", "ME"], "ciencias_naturales"),
+    curso("MA2105", 1, 4, ["ME", "CE"], "ciencias_naturales")
+], 14)).
 
-% Balanceada y con areas permitidas, pero trae MA2105 y MA2104 juntos.
+% Balanceada y con areas permitidas, pero trae FI1102 y MA2105 juntos.
 con_incompatibles(combinacion(4, [
     curso("MA2105", 1, 4, ["ME", "CE"], "ciencias_naturales"),
-    curso("MA2104", 2, 4, ["CE"], "ciencias_naturales"),
-    curso("MI3124", 1, 4, ["ME"], "materiales_mecanica")
-], 12)).
+    curso("FI1102", 3, 3, ["CE", "ME"], "ciencias_naturales")
+], 7)).
 
 % Rompe balance y area a la vez, se reporta balance porque se revisa primero.
 rompe_dos(combinacion(5, [
     curso("CE1101", 1, 3, ["CE"], "software"),
     curso("CE1103", 3, 4, ["CE"], "software"),
-    curso("CE1106", 2, 3, ["CE"], "software")
-], 10)).
+    curso("CE1106", 2, 3, ["CE"], "software"),
+    curso("CE2103", 1, 4, ["CE"], "software")
+], 14)).
 
 :- begin_tests(razon).
 
@@ -62,7 +64,7 @@ test(rompe_balance) :-
     assertion(Cumple == false), assertion(Razon == balance_carreras).
 
 test(rompe_area) :-
-    tres_de_un_area(C), evaluar(C, Cumple, Razon),
+    cuatro_de_un_area(C), evaluar(C, Cumple, Razon),
     assertion(Cumple == false), assertion(Razon == limite_area).
 
 test(rompe_incompatibilidad) :-
@@ -96,9 +98,10 @@ test(json_de_salida) :-
     assertion(R1.id == 1),
     assertion(R1.cumple == true),
     assertion(R1.razon == null),
-    assertion(R1.pares = [_{curso:"CE1106", grupo:1},
-                           _{curso:"MI2101", grupo:1},
-                           _{curso:"FI1101", grupo:5}]),
+    findall(Curso-Grupo,
+            (member(P, R1.pares), Curso = P.curso, Grupo = P.grupo),
+            Pares),
+    assertion(Pares == ["CE1106"-1, "MI2101"-1, "FI1101"-5]),
     assertion(R2.cumple == false),
     assertion(R2.razon == "balance_carreras").
 
