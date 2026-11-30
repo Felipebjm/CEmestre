@@ -1,23 +1,78 @@
 using etapa_4.Facade;
 using etapa_4.Modelo;
+using etapa_4.Vista;
 
 namespace etapa_4
 {
     /// <summary>
     /// Vista principal de CEmestre. Carga el catalogo al abrir, permite cargar
-    /// los resultados de Prolog y muestra el estado de la combinacion escogida.
+    /// los resultados de Prolog, muestra el estado de la combinacion escogida
+    /// y pinta su horario semanal.
     /// </summary>
     public partial class CEmestre : Form
     {
+        private const float AltoEncabezado = 40F;
+        private const float AltoFilaMediaHora = 20F;
+
+        // Un color por curso dentro de la combinacion, para distinguirlos en el horario.
+        private static readonly Color[] ColoresCursos =
+        {
+            Color.FromArgb(198, 219, 252),
+            Color.FromArgb(200, 236, 214),
+            Color.FromArgb(253, 226, 190),
+            Color.FromArgb(232, 212, 247),
+            Color.FromArgb(252, 205, 210),
+            Color.FromArgb(207, 236, 240),
+            Color.FromArgb(240, 233, 190),
+            Color.FromArgb(222, 226, 232)
+        };
+
         private readonly FacadeCarga facadeCarga = new FacadeCarga();
+        private readonly List<Label> bloquesPintados = new();
         private List<Combinacion> combinaciones = new();
 
         public CEmestre()
         {
             InitializeComponent();
+            ConfigurarFilasDeMediaHora();
             btnCargarArchivos.Click += BtnCargarArchivos_Click;
             lstCombinaciones.SelectedIndexChanged += LstCombinaciones_SelectedIndexChanged;
             CargarCatalogoInicial();
+        }
+
+        /// <summary>
+        /// El diseño trae una fila por hora, pero las clases del TEC empiezan a las y media.
+        /// Se cambia la tabla a filas de media hora y cada etiqueta de hora ocupa dos filas.
+        /// </summary>
+        private void ConfigurarFilasDeMediaHora()
+        {
+            Label[] etiquetasHora =
+            {
+                lblHora7, lblHora8, lblHora9, lblHora10, lblHora11, lblHora12, lblHora13, lblHora14,
+                lblHora15, lblHora16, lblHora17, lblHora18, lblHora19, lblHora20, lblHora21
+            };
+
+            int filas = UbicadorHorario.CantidadFilas;
+
+            tlpHorarioSemanal.SuspendLayout();
+            tlpHorarioSemanal.RowStyles.Clear();
+            tlpHorarioSemanal.RowCount = UbicadorHorario.PrimeraFilaDeHoras + filas;
+            tlpHorarioSemanal.RowStyles.Add(new RowStyle(SizeType.Absolute, AltoEncabezado));
+            for (int i = 0; i < filas; i++)
+            {
+                tlpHorarioSemanal.RowStyles.Add(new RowStyle(SizeType.Absolute, AltoFilaMediaHora));
+            }
+
+            for (int i = 0; i < etiquetasHora.Length; i++)
+            {
+                int fila = UbicadorHorario.PrimeraFilaDeHoras + i * 2;
+                tlpHorarioSemanal.SetCellPosition(etiquetasHora[i], new TableLayoutPanelCellPosition(0, fila));
+                tlpHorarioSemanal.SetRowSpan(etiquetasHora[i], 2);
+            }
+
+            // Alto total, encabezado, filas y una linea de borde por fila.
+            tlpHorarioSemanal.Height = (int)(AltoEncabezado + filas * AltoFilaMediaHora) + tlpHorarioSemanal.RowCount + 1;
+            tlpHorarioSemanal.ResumeLayout();
         }
 
         private void CargarCatalogoInicial()
@@ -128,10 +183,12 @@ namespace etapa_4
             }
         }
 
-        // Muestra creditos, estado y motivo de rechazo de la combinacion escogida.
+        // Muestra creditos, estado, motivo de rechazo y el horario de la combinacion escogida.
         private void MostrarDetalle(Combinacion combinacion)
         {
-            lblDetalleHorario.Text = $"Combinación {combinacion.Id}";
+            lblDetalleHorario.Text =
+                $"Combinación {combinacion.Id}, {combinacion.Pares.Count} cursos, {combinacion.CreditosTotales} créditos";
+            PintarHorario(combinacion);
             lblCreditosTotales.Text = combinacion.CreditosTotales.ToString();
             lblEstadoCombinacion.Text = combinacion.Cumple ? "Válida" : "Rechazada";
             lblEstadoCombinacion.ForeColor = combinacion.Cumple ? Color.ForestGreen : Color.Firebrick;
@@ -142,11 +199,78 @@ namespace etapa_4
 
         private void LimpiarDetalle()
         {
+            LimpiarHorario();
             lblDetalleHorario.Text = "Sin combinación seleccionada";
             lblCreditosTotales.Text = "—";
             lblEstadoCombinacion.Text = "Sin evaluar";
             lblEstadoCombinacion.ForeColor = Color.FromArgb(24, 43, 73);
             lblMotivoRechazo.Text = "Selecciona una combinación para consultar su estado.";
+        }
+
+        /// <summary>
+        /// Pinta cada bloque de cada curso en su dia y hora. El bloque muestra el codigo,
+        /// el numero de grupo, el nombre del curso y la hora, y ocupa tantas filas como dure.
+        /// </summary>
+        private void PintarHorario(Combinacion combinacion)
+        {
+            LimpiarHorario();
+            tlpHorarioSemanal.SuspendLayout();
+
+            for (int i = 0; i < combinacion.Pares.Count; i++)
+            {
+                ParCursoGrupo par = combinacion.Pares[i];
+                if (par.GrupoDetalle is null)
+                {
+                    continue;
+                }
+
+                Color color = ColoresCursos[i % ColoresCursos.Length];
+                string nombre = par.CursoDetalle?.Nombre ?? string.Empty;
+
+                foreach (Horario horario in par.GrupoDetalle.Horario)
+                {
+                    UbicacionBloque? ubicacion = UbicadorHorario.Ubicar(horario);
+                    if (ubicacion is null)
+                    {
+                        continue;
+                    }
+
+                    Label bloque = CrearBloque(par, nombre, horario, color);
+                    tlpHorarioSemanal.Controls.Add(bloque, ubicacion.Value.Columna, ubicacion.Value.Fila);
+                    tlpHorarioSemanal.SetRowSpan(bloque, ubicacion.Value.CantidadFilas);
+                    bloquesPintados.Add(bloque);
+                }
+            }
+
+            tlpHorarioSemanal.ResumeLayout();
+        }
+
+        private static Label CrearBloque(ParCursoGrupo par, string nombre, Horario horario, Color color)
+        {
+            return new Label
+            {
+                Text = $"{par.Curso}  G{par.Grupo}\n{nombre}\n{horario.Inicio} - {horario.Fin}",
+                BackColor = color,
+                ForeColor = Color.FromArgb(24, 43, 73),
+                Font = new Font("Segoe UI", 8F),
+                TextAlign = ContentAlignment.MiddleCenter,
+                AutoEllipsis = true,
+                Dock = DockStyle.Fill,
+                Margin = new Padding(1)
+            };
+        }
+
+        // Quita los bloques de la combinacion anterior, sin tocar los dias ni las horas.
+        private void LimpiarHorario()
+        {
+            tlpHorarioSemanal.SuspendLayout();
+            foreach (Label bloque in bloquesPintados)
+            {
+                tlpHorarioSemanal.Controls.Remove(bloque);
+                bloque.Dispose();
+            }
+            bloquesPintados.Clear();
+            tlpHorarioSemanal.ResumeLayout();
         }
 
         // Convierte la razon que exporta Prolog a un texto que entienda el estudiante.
