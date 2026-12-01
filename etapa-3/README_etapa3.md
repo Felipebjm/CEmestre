@@ -64,6 +64,10 @@ swipl etapa-3/test/testRazonExportar.pl
   | arte_deporte | 3 |
   | **Total** | **107** |
 
+- **Ajustes a las etapas anteriores**
+
+  El area se agrego en el catalogo de entrada y la etapa 1 en C la lee y la exporta en `catalogo_salido.json`. La etapa 2 en Racket la lee, y como Prolog tambien necesita los creditos de cada curso para la regla de balance, su exportacion se amplio para incluir por cada seleccion el area, el nombre y los creditos. En la etapa 1 se subio `MAX_CURSOS` de 81 a 120, porque el limite anterior cortaba el catalogo extendido y dejaba fuera el semestre 8. En los tres casos solo se agregaron datos o se ampliaron limites, la logica de cada etapa no cambio y sus pruebas siguen pasando.
+
 - **Creditos de cursos compartidos en la regla de balance**
 
   Los creditos de un curso compartido entre CE y ME se reparten en partes iguales entre sus carreras, por ejemplo MA2105 de 4 creditos le aporta 2 a cada una. Asi los porcentajes siempre suman 100%. Si se sumaran completos a ambas carreras, una combinacion solo de cursos compartidos quedaria en 100% para las dos y se rechazaria sin estar cargada hacia ninguna.

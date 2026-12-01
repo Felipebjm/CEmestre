@@ -59,6 +59,8 @@ Antes de exportar las combinaciones tambien se revisa que sus creditos esten den
 
 **Formato de exportacion en JSON construido a mano.** Para la exportacion se armo el JSON como texto directamente en `exportar.rkt`, igual que se hizo con cJSON en la etapa 1 pero mas simple porque la estructura de salida es plana. Cada combinacion exporta la lista de pares curso y grupo, los creditos totales, y la carrera de origen de cada curso se incluye dentro de su propia seleccion, porque un mismo estudiante puede estar combinando cursos de carreras distintas en una sola combinacion.
 
+**Ajuste para la etapa 3.** La etapa 3 necesita el area y los creditos de cada curso para evaluar sus reglas. Por eso se agrego el campo `area` a `Curso`, y cada seleccion exporta ademas el area, el nombre y los creditos del curso. Solo se agregaron campos a la salida, la forma de generar y filtrar las combinaciones no cambio.
+
 **Carreras como lista en vez de duplicar cursos compartidos.** Un curso puede pertenecer a mas de una carrera, por ejemplo fisica general la comparten computadores y materiales. La primera opcion que se penso fue separar esos cursos en una entrada distinta por cada carrera, pero eso obliga a procesar y comparar el mismo curso dos veces al generar combinaciones, duplicando trabajo sin necesidad. Se decidio en cambio dejar un curso compartido como una sola entrada en el catalogo, y que la exportacion liste todas las carreras a las que pertenece en un arreglo, en vez de un solo valor. Asi se mantiene la informacion completa sin duplicar cursos.
 
 **Filtrar tambien por cursos habilitados.** Ademas de quedarse con los cursos de interes del estudiante, `filtrarCursosInteres` descarta los cursos que el modulo de C ya marco como no habilitados (`puede-matricular` en falso), porque el enunciado pide generar combinaciones solo con cursos habilitados, no basta con que el estudiante este interesado.
@@ -69,7 +71,7 @@ Dos cursos con un grupo cada uno que empiezan y terminan exactamente a la misma 
 
 ## Estructuras de datos
 
-- `Curso`, codigo, nombre, creditos, semestre, carreras, la lista de grupos que ofrece, si tiene choques y si el estudiante puede matricularlo.
+- `Curso`, codigo, nombre, area, creditos, semestre, carreras, la lista de grupos que ofrece, si tiene choques y si el estudiante puede matricularlo.
 - `Grupo`, numero de grupo y su lista de bloques de horario.
 - `BloqueHorario`, dia, hora de inicio y hora de fin.
 - `PreferenciaCurso`, el codigo de un curso de interes junto con los numeros de grupo que tambien le interesan al estudiante de ese curso.
