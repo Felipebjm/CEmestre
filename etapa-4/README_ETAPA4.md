@@ -32,8 +32,8 @@ El código está organizado por carpetas, cada una con su propio espacio de nomb
 ## Patrones de diseño
 
 - **Adapter.** `ICargadorDatos<T>` es el contrato que usa el programa para cargar datos sin saber de qué formato vienen. `AdaptadorCatalogoC` y `AdaptadorProlog` lo implementan, cada uno adapta su archivo al modelo.
-- **Strategy.** Pendiente, criterios de orden.
-- **Factory.** Pendiente, creación de los criterios.
+- **Strategy.** `ICriterioOrden` define un criterio con su `Nombre` y el método `Ordenar`. `MenosDias` y `MenosHuecos` lo implementan, cada uno con su forma de ordenar. La ventana solo trabaja con la interfaz, entonces se puede agregar un criterio nuevo sin tocarla. Esto también da la jerarquía de clases y el polimorfismo, la misma llamada `Ordenar` hace algo distinto según el criterio escogido.
+- **Factory.** `FabricaCriterios.ObtenerCriterios()` crea los criterios disponibles. El selector de la ventana se llena con lo que devuelve la fábrica, así para agregar un criterio solo se agrega a la fábrica.
 
 Además se usa un Facade para la carga, que no es uno de los dos patrones solicitados.
 
@@ -49,4 +49,9 @@ Además se usa un Facade para la carga, que no es uno de los dos patrones solici
 
 ## Criterios de orden
 
-Pendiente.
+- **Menos días en el TEC.** Cuenta cuántos días distintos tiene clases la combinación y pone primero las de menos días.
+- **Menos huecos.** Suma los minutos libres entre clases del mismo día y pone primero las que tienen menos tiempo muerto.
+
+En los dos casos, si dos combinaciones empatan se ordenan por su id. No se usó un criterio por créditos porque todas las combinaciones tienen los mismos cursos y suman los mismos créditos, así que ordenar por eso no cambiaría nada.
+
+Al cambiar el criterio en el selector, la lista se vuelve a ordenar y se selecciona la primera combinación.

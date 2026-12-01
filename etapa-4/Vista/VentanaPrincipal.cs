@@ -1,3 +1,4 @@
+using etapa_4.Estrategias;
 using etapa_4.Facade;
 using etapa_4.Modelo;
 using etapa_4.Vista;
@@ -35,6 +36,7 @@ namespace etapa_4
         {
             InitializeComponent();
             ConfigurarFilasDeMediaHora();
+            ConfigurarSelectorDeOrden();
             btnCargarArchivos.Click += BtnCargarArchivos_Click;
             lstCombinaciones.SelectedIndexChanged += LstCombinaciones_SelectedIndexChanged;
             CargarCatalogoInicial();
@@ -149,11 +151,44 @@ namespace etapa_4
         }
 
         // Llena la lista con las combinaciones cargadas y selecciona la primera.
+        // Llena el selector con los criterios que da la fabrica. La ventana no conoce
+        // las clases concretas, solo la interfaz ICriterioOrden.
+        private void ConfigurarSelectorDeOrden()
+        {
+            cmbCriterio.Items.Clear();
+            cmbCriterio.DisplayMember = nameof(ICriterioOrden.Nombre);
+            foreach (ICriterioOrden criterio in FabricaCriterios.ObtenerCriterios())
+            {
+                cmbCriterio.Items.Add(criterio);
+            }
+
+            if (cmbCriterio.Items.Count > 0)
+            {
+                cmbCriterio.SelectedIndex = 0;
+            }
+
+            cmbCriterio.SelectedIndexChanged += CmbCriterio_SelectedIndexChanged;
+        }
+
+        private void CmbCriterio_SelectedIndexChanged(object? sender, EventArgs e)
+        {
+            if (combinaciones.Count > 0)
+            {
+                MostrarCombinaciones();
+            }
+        }
+
+        // Llena la lista con las combinaciones ordenadas por el criterio escogido
+        // y selecciona la primera.
         private void MostrarCombinaciones()
         {
+            List<Combinacion> ordenadas = cmbCriterio.SelectedItem is ICriterioOrden criterio
+                ? criterio.Ordenar(combinaciones)
+                : combinaciones;
+
             lstCombinaciones.BeginUpdate();
             lstCombinaciones.Items.Clear();
-            foreach (Combinacion combinacion in combinaciones)
+            foreach (Combinacion combinacion in ordenadas)
             {
                 lstCombinaciones.Items.Add(combinacion);
             }
