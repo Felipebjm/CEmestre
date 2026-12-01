@@ -1413,7 +1413,7 @@
 			"requisitos":	["FI1101"],
 			"correquisitos":	["MA1102"],
 			"tieneChoque":	true,
-			"puedeMatricular":	false
+			"puedeMatricular":	true
 		}, {
 			"codigo":	"FI1202",
 			"nombre":	"laboratorio física general II",
@@ -1460,7 +1460,7 @@
 			"requisitos":	["FI1201"],
 			"correquisitos":	["FI1102"],
 			"tieneChoque":	true,
-			"puedeMatricular":	false
+			"puedeMatricular":	true
 		}, {
 			"codigo":	"MA2104",
 			"nombre":	"cálculo superior",
@@ -1716,7 +1716,7 @@
 			"requisitos":	["FI1202"],
 			"correquisitos":	[],
 			"tieneChoque":	true,
-			"puedeMatricular":	true
+			"puedeMatricular":	false
 		}, {
 			"codigo":	"EL2114",
 			"nombre":	"circuitos eléctricos en corriente alterna",
@@ -1908,7 +1908,7 @@
 			"requisitos":	["FI1102"],
 			"correquisitos":	[],
 			"tieneChoque":	true,
-			"puedeMatricular":	true
+			"puedeMatricular":	false
 		}, {
 			"codigo":	"CM2401",
 			"nombre":	"metalurgia física",
@@ -2436,7 +2436,7 @@
 			"requisitos":	["FI1102", "FI1202"],
 			"correquisitos":	[],
 			"tieneChoque":	true,
-			"puedeMatricular":	true
+			"puedeMatricular":	false
 		}, {
 			"codigo":	"SO2601",
 			"nombre":	"fundamentos de seguridad e higiene ocupacional",
@@ -2894,6 +2894,547 @@
 						}]
 				}],
 			"requisitos":	["CM3207", "CM3601"],
+			"correquisitos":	[],
+			"tieneChoque":	true,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CM4702",
+			"nombre":	"materiales cerámicos y compuestos",
+			"area":	"materiales_mecanica",
+			"creditos":	3,
+			"semestre":	7,
+			"carreras":	["ME"],
+			"grupos":	[{
+					"numeroGrupo":	1,
+					"horario":	[{
+							"dia":	"VIE",
+							"inicio":	"17:00",
+							"fin":	"20:50"
+						}]
+				}],
+			"requisitos":	["CM2401", "CM4305"],
+			"correquisitos":	[],
+			"tieneChoque":	true,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"AE4208",
+			"nombre":	"desarrollo de emprendedores",
+			"area":	"gestion",
+			"creditos":	4,
+			"semestre":	8,
+			"carreras":	["CE"],
+			"grupos":	[{
+					"numeroGrupo":	1,
+					"horario":	[{
+							"dia":	"MAR",
+							"inicio":	"17:00",
+							"fin":	"20:50"
+						}]
+				}, {
+					"numeroGrupo":	2,
+					"horario":	[{
+							"dia":	"MIE",
+							"inicio":	"17:00",
+							"fin":	"20:50"
+						}]
+				}, {
+					"numeroGrupo":	3,
+					"horario":	[{
+							"dia":	"JUE",
+							"inicio":	"17:00",
+							"fin":	"20:50"
+						}]
+				}, {
+					"numeroGrupo":	4,
+					"horario":	[{
+							"dia":	"VIE",
+							"inicio":	"07:30",
+							"fin":	"11:20"
+						}]
+				}, {
+					"numeroGrupo":	5,
+					"horario":	[{
+							"dia":	"LUN",
+							"inicio":	"07:30",
+							"fin":	"11:20"
+						}]
+				}],
+			"requisitos":	["CS2101"],
+			"correquisitos":	[],
+			"tieneChoque":	true,
+			"puedeMatricular":	true
+		}, {
+			"codigo":	"CE1113",
+			"nombre":	"sistemas empotrados",
+			"area":	"electronica",
+			"creditos":	3,
+			"semestre":	8,
+			"carreras":	["CE"],
+			"grupos":	[{
+					"numeroGrupo":	1,
+					"horario":	[{
+							"dia":	"JUE",
+							"inicio":	"15:00",
+							"fin":	"16:50"
+						}, {
+							"dia":	"MAR",
+							"inicio":	"15:00",
+							"fin":	"16:50"
+						}]
+				}],
+			"requisitos":	["CE4303"],
+			"correquisitos":	[],
+			"tieneChoque":	true,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CE5301",
+			"nombre":	"redes de computadores",
+			"area":	"software",
+			"creditos":	4,
+			"semestre":	8,
+			"carreras":	["CE"],
+			"grupos":	[{
+					"numeroGrupo":	1,
+					"horario":	[{
+							"dia":	"JUE",
+							"inicio":	"17:00",
+							"fin":	"18:50"
+						}, {
+							"dia":	"MAR",
+							"inicio":	"17:00",
+							"fin":	"18:50"
+						}]
+				}],
+			"requisitos":	["CE1116", "CE4303"],
+			"correquisitos":	[],
+			"tieneChoque":	true,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CE5701",
+			"nombre":	"electiva i",
+			"area":	"software",
+			"creditos":	3,
+			"semestre":	8,
+			"carreras":	["CE"],
+			"grupos":	[],
+			"requisitos":	["CE4302", "CI3203"],
+			"correquisitos":	[],
+			"tieneChoque":	false,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CS3404",
+			"nombre":	"seminario de ética para la ingeniería",
+			"area":	"humanidades",
+			"creditos":	2,
+			"semestre":	8,
+			"carreras":	["CE", "ME"],
+			"grupos":	[{
+					"numeroGrupo":	1,
+					"horario":	[{
+							"dia":	"MAR",
+							"inicio":	"09:30",
+							"fin":	"12:20"
+						}]
+				}, {
+					"numeroGrupo":	2,
+					"horario":	[{
+							"dia":	"LUN",
+							"inicio":	"18:00",
+							"fin":	"20:50"
+						}]
+				}, {
+					"numeroGrupo":	3,
+					"horario":	[{
+							"dia":	"MAR",
+							"inicio":	"18:00",
+							"fin":	"20:50"
+						}]
+				}, {
+					"numeroGrupo":	4,
+					"horario":	[{
+							"dia":	"MIE",
+							"inicio":	"13:00",
+							"fin":	"15:50"
+						}]
+				}, {
+					"numeroGrupo":	5,
+					"horario":	[{
+							"dia":	"MIE",
+							"inicio":	"09:30",
+							"fin":	"12:20"
+						}]
+				}],
+			"requisitos":	["CS2101"],
+			"correquisitos":	[],
+			"tieneChoque":	true,
+			"puedeMatricular":	true
+		}, {
+			"codigo":	"CM4101",
+			"nombre":	"modelación y simulación",
+			"area":	"materiales_mecanica",
+			"creditos":	4,
+			"semestre":	8,
+			"carreras":	["ME"],
+			"grupos":	[{
+					"numeroGrupo":	1,
+					"horario":	[{
+							"dia":	"LUN",
+							"inicio":	"18:00",
+							"fin":	"21:50"
+						}]
+				}],
+			"requisitos":	["CM3603", "CM4701"],
+			"correquisitos":	[],
+			"tieneChoque":	true,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CM4801",
+			"nombre":	"caracterización de materiales",
+			"area":	"materiales_mecanica",
+			"creditos":	4,
+			"semestre":	8,
+			"carreras":	["ME"],
+			"grupos":	[{
+					"numeroGrupo":	1,
+					"horario":	[{
+							"dia":	"MAR",
+							"inicio":	"13:00",
+							"fin":	"16:50"
+						}]
+				}],
+			"requisitos":	["CM4305", "CM4702"],
+			"correquisitos":	[],
+			"tieneChoque":	true,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CM4802",
+			"nombre":	"gestión de proyectos",
+			"area":	"gestion",
+			"creditos":	3,
+			"semestre":	8,
+			"carreras":	["ME"],
+			"grupos":	[{
+					"numeroGrupo":	1,
+					"horario":	[{
+							"dia":	"MIE",
+							"inicio":	"17:00",
+							"fin":	"20:50"
+						}]
+				}],
+			"requisitos":	["AE5121"],
+			"correquisitos":	[],
+			"tieneChoque":	true,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CM4803",
+			"nombre":	"taller de diseño en ciencia e ingeniería de los materiales",
+			"area":	"materiales_mecanica",
+			"creditos":	7,
+			"semestre":	8,
+			"carreras":	["ME"],
+			"grupos":	[{
+					"numeroGrupo":	1,
+					"horario":	[{
+							"dia":	"MIE",
+							"inicio":	"07:30",
+							"fin":	"11:20"
+						}]
+				}],
+			"requisitos":	["CM3205"],
+			"correquisitos":	["CM4101", "CM4802"],
+			"tieneChoque":	true,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CE1114",
+			"nombre":	"proyecto de aplicación de la ingeniería en computadores",
+			"area":	"software",
+			"creditos":	4,
+			"semestre":	9,
+			"carreras":	["CE"],
+			"grupos":	[{
+					"numeroGrupo":	1,
+					"horario":	[{
+							"dia":	"VIE",
+							"inicio":	"07:30",
+							"fin":	"11:20"
+						}]
+				}],
+			"requisitos":	["AE4208", "CE1112", "CE1113"],
+			"correquisitos":	[],
+			"tieneChoque":	true,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CE1115",
+			"nombre":	"seguridad de la información",
+			"area":	"software",
+			"creditos":	3,
+			"semestre":	9,
+			"carreras":	["CE"],
+			"grupos":	[{
+					"numeroGrupo":	1,
+					"horario":	[{
+							"dia":	"JUE",
+							"inicio":	"19:00",
+							"fin":	"20:50"
+						}, {
+							"dia":	"MAR",
+							"inicio":	"19:00",
+							"fin":	"20:50"
+						}]
+				}],
+			"requisitos":	["CE5301"],
+			"correquisitos":	[],
+			"tieneChoque":	true,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CE1117",
+			"nombre":	"formulación y gestión de proyectos",
+			"area":	"gestion",
+			"creditos":	3,
+			"semestre":	9,
+			"carreras":	["CE"],
+			"grupos":	[{
+					"numeroGrupo":	1,
+					"horario":	[{
+							"dia":	"LUN",
+							"inicio":	"18:00",
+							"fin":	"21:50"
+						}]
+				}],
+			"requisitos":	["CE5301"],
+			"correquisitos":	["CE1114"],
+			"tieneChoque":	true,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CE5801",
+			"nombre":	"electiva ii",
+			"area":	"software",
+			"creditos":	3,
+			"semestre":	9,
+			"carreras":	["CE"],
+			"grupos":	[],
+			"requisitos":	["CE5701"],
+			"correquisitos":	[],
+			"tieneChoque":	false,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CE5901",
+			"nombre":	"electiva iii",
+			"area":	"software",
+			"creditos":	3,
+			"semestre":	9,
+			"carreras":	["CE"],
+			"grupos":	[],
+			"requisitos":	["CE5701"],
+			"correquisitos":	[],
+			"tieneChoque":	false,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CS4402",
+			"nombre":	"seminario de estudios costarricenses",
+			"area":	"humanidades",
+			"creditos":	2,
+			"semestre":	9,
+			"carreras":	["CE", "ME"],
+			"grupos":	[{
+					"numeroGrupo":	1,
+					"horario":	[{
+							"dia":	"MAR",
+							"inicio":	"15:00",
+							"fin":	"17:50"
+						}]
+				}, {
+					"numeroGrupo":	2,
+					"horario":	[{
+							"dia":	"MAR",
+							"inicio":	"13:00",
+							"fin":	"15:50"
+						}]
+				}, {
+					"numeroGrupo":	3,
+					"horario":	[{
+							"dia":	"MIE",
+							"inicio":	"15:00",
+							"fin":	"17:50"
+						}]
+				}, {
+					"numeroGrupo":	4,
+					"horario":	[{
+							"dia":	"MAR",
+							"inicio":	"09:30",
+							"fin":	"12:20"
+						}]
+				}, {
+					"numeroGrupo":	5,
+					"horario":	[{
+							"dia":	"MAR",
+							"inicio":	"09:30",
+							"fin":	"12:20"
+						}]
+				}],
+			"requisitos":	["CS3404"],
+			"correquisitos":	[],
+			"tieneChoque":	true,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CM4309",
+			"nombre":	"corrosión y protección de materiales",
+			"area":	"materiales_mecanica",
+			"creditos":	4,
+			"semestre":	9,
+			"carreras":	["ME"],
+			"grupos":	[{
+					"numeroGrupo":	1,
+					"horario":	[{
+							"dia":	"MAR",
+							"inicio":	"07:30",
+							"fin":	"11:20"
+						}]
+				}],
+			"requisitos":	["CM3602", "CM4801"],
+			"correquisitos":	[],
+			"tieneChoque":	true,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CM5104",
+			"nombre":	"diseño de moldes y troqueles",
+			"area":	"materiales_mecanica",
+			"creditos":	4,
+			"semestre":	9,
+			"carreras":	["ME"],
+			"grupos":	[{
+					"numeroGrupo":	1,
+					"horario":	[{
+							"dia":	"JUE",
+							"inicio":	"17:00",
+							"fin":	"20:50"
+						}]
+				}],
+			"requisitos":	["CM3205", "CM4305"],
+			"correquisitos":	[],
+			"tieneChoque":	true,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CM5200",
+			"nombre":	"electiva i",
+			"area":	"materiales_mecanica",
+			"creditos":	4,
+			"semestre":	9,
+			"carreras":	["ME"],
+			"grupos":	[],
+			"requisitos":	["CM4802"],
+			"correquisitos":	[],
+			"tieneChoque":	false,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CM5302",
+			"nombre":	"equipos auxiliares de planta",
+			"area":	"materiales_mecanica",
+			"creditos":	3,
+			"semestre":	9,
+			"carreras":	["ME"],
+			"grupos":	[{
+					"numeroGrupo":	1,
+					"horario":	[{
+							"dia":	"VIE",
+							"inicio":	"13:00",
+							"fin":	"16:50"
+						}]
+				}],
+			"requisitos":	["CM3208", "CM4701"],
+			"correquisitos":	[],
+			"tieneChoque":	true,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CM5901",
+			"nombre":	"ensayos no destructivos",
+			"area":	"materiales_mecanica",
+			"creditos":	3,
+			"semestre":	9,
+			"carreras":	["ME"],
+			"grupos":	[{
+					"numeroGrupo":	1,
+					"horario":	[{
+							"dia":	"LUN",
+							"inicio":	"07:30",
+							"fin":	"11:20"
+						}]
+				}],
+			"requisitos":	["CM4801"],
+			"correquisitos":	[],
+			"tieneChoque":	true,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CE5601",
+			"nombre":	"trabajo final de graduación",
+			"area":	"software",
+			"creditos":	12,
+			"semestre":	10,
+			"carreras":	["CE"],
+			"grupos":	[{
+					"numeroGrupo":	1,
+					"horario":	[{
+							"dia":	"JUE",
+							"inicio":	"18:00",
+							"fin":	"20:50"
+						}]
+				}],
+			"requisitos":	["Ver todos"],
+			"correquisitos":	[],
+			"tieneChoque":	true,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CM5220",
+			"nombre":	"electiva ii",
+			"area":	"materiales_mecanica",
+			"creditos":	4,
+			"semestre":	10,
+			"carreras":	["ME"],
+			"grupos":	[],
+			"requisitos":	["CM4802"],
+			"correquisitos":	[],
+			"tieneChoque":	false,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CM5240",
+			"nombre":	"electiva iii",
+			"area":	"materiales_mecanica",
+			"creditos":	4,
+			"semestre":	10,
+			"carreras":	["ME"],
+			"grupos":	[],
+			"requisitos":	["CM4309"],
+			"correquisitos":	[],
+			"tieneChoque":	false,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"CM5300",
+			"nombre":	"proyecto final de graduación",
+			"area":	"materiales_mecanica",
+			"creditos":	10,
+			"semestre":	10,
+			"carreras":	["ME"],
+			"grupos":	[],
+			"requisitos":	["CM4803", "CM5104"],
+			"correquisitos":	[],
+			"tieneChoque":	false,
+			"puedeMatricular":	false
+		}, {
+			"codigo":	"PI5101",
+			"nombre":	"gestión de procesos",
+			"area":	"gestion",
+			"creditos":	4,
+			"semestre":	10,
+			"carreras":	["ME"],
+			"grupos":	[{
+					"numeroGrupo":	1,
+					"horario":	[{
+							"dia":	"JUE",
+							"inicio":	"13:00",
+							"fin":	"16:50"
+						}]
+				}],
+			"requisitos":	["CM4802"],
 			"correquisitos":	[],
 			"tieneChoque":	true,
 			"puedeMatricular":	false
