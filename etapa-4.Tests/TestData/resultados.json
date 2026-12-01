@@ -1,0 +1,644 @@
+{
+  "resultados": [
+    {
+      "creditos_totales": 18,
+      "cumple": true,
+      "id": 1,
+      "pares": [
+        {
+          "curso": "CI0202",
+          "grupo": 1
+        },
+        {
+          "curso": "EL2113",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2104",
+          "grupo": 2
+        },
+        {
+          "curso": "MA2105",
+          "grupo": 1
+        },
+        {
+          "curso": "CS2303",
+          "grupo": 2
+        },
+        {
+          "curso": "CI3203",
+          "grupo": 1
+        }
+      ],
+      "razon": null
+    },
+    {
+      "creditos_totales": 18,
+      "cumple": false,
+      "id": 2,
+      "pares": [
+        {
+          "curso": "CI0202",
+          "grupo": 1
+        },
+        {
+          "curso": "EL2113",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2104",
+          "grupo": 2
+        },
+        {
+          "curso": "MA2105",
+          "grupo": 1
+        },
+        {
+          "curso": "CS2303",
+          "grupo": 4
+        },
+        {
+          "curso": "CI3203",
+          "grupo": 1
+        }
+      ],
+      "razon": "limite_area"
+    },
+    {
+      "creditos_totales": 18,
+      "cumple": false,
+      "id": 3,
+      "pares": [
+        {
+          "curso": "CI0202",
+          "grupo": 1
+        },
+        {
+          "curso": "EL2113",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2104",
+          "grupo": 2
+        },
+        {
+          "curso": "MA2105",
+          "grupo": 2
+        },
+        {
+          "curso": "CS2303",
+          "grupo": 2
+        },
+        {
+          "curso": "CI3203",
+          "grupo": 1
+        }
+      ],
+      "razon": "balance_carreras"
+    },
+    {
+      "creditos_totales": 18,
+      "cumple": false,
+      "id": 4,
+      "pares": [
+        {
+          "curso": "CI0202",
+          "grupo": 1
+        },
+        {
+          "curso": "EL2113",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2104",
+          "grupo": 2
+        },
+        {
+          "curso": "MA2105",
+          "grupo": 2
+        },
+        {
+          "curso": "CS2303",
+          "grupo": 4
+        },
+        {
+          "curso": "CI3203",
+          "grupo": 1
+        }
+      ],
+      "razon": "incompatibilidad"
+    },
+    {
+      "creditos_totales": 18,
+      "cumple": true,
+      "id": 5,
+      "pares": [
+        {
+          "curso": "CI0202",
+          "grupo": 1
+        },
+        {
+          "curso": "EL2113",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2104",
+          "grupo": 2
+        },
+        {
+          "curso": "MA2105",
+          "grupo": 3
+        },
+        {
+          "curso": "CS2303",
+          "grupo": 2
+        },
+        {
+          "curso": "CI3203",
+          "grupo": 2
+        }
+      ],
+      "razon": null
+    },
+    {
+      "creditos_totales": 18,
+      "cumple": true,
+      "id": 6,
+      "pares": [
+        {
+          "curso": "CI0202",
+          "grupo": 1
+        },
+        {
+          "curso": "EL2113",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2104",
+          "grupo": 2
+        },
+        {
+          "curso": "MA2105",
+          "grupo": 3
+        },
+        {
+          "curso": "CS2303",
+          "grupo": 4
+        },
+        {
+          "curso": "CI3203",
+          "grupo": 1
+        }
+      ],
+      "razon": null
+    },
+    {
+      "creditos_totales": 18,
+      "cumple": true,
+      "id": 7,
+      "pares": [
+        {
+          "curso": "CI0202",
+          "grupo": 1
+        },
+        {
+          "curso": "EL2113",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2104",
+          "grupo": 2
+        },
+        {
+          "curso": "MA2105",
+          "grupo": 5
+        },
+        {
+          "curso": "CS2303",
+          "grupo": 2
+        },
+        {
+          "curso": "CI3203",
+          "grupo": 2
+        }
+      ],
+      "razon": null
+    },
+    {
+      "creditos_totales": 18,
+      "cumple": true,
+      "id": 8,
+      "pares": [
+        {
+          "curso": "CI0202",
+          "grupo": 1
+        },
+        {
+          "curso": "EL2113",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2104",
+          "grupo": 2
+        },
+        {
+          "curso": "MA2105",
+          "grupo": 5
+        },
+        {
+          "curso": "CS2303",
+          "grupo": 4
+        },
+        {
+          "curso": "CI3203",
+          "grupo": 1
+        }
+      ],
+      "razon": null
+    },
+    {
+      "creditos_totales": 18,
+      "cumple": true,
+      "id": 9,
+      "pares": [
+        {
+          "curso": "CI0202",
+          "grupo": 1
+        },
+        {
+          "curso": "EL2113",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2104",
+          "grupo": 6
+        },
+        {
+          "curso": "MA2105",
+          "grupo": 1
+        },
+        {
+          "curso": "CS2303",
+          "grupo": 2
+        },
+        {
+          "curso": "CI3203",
+          "grupo": 2
+        }
+      ],
+      "razon": null
+    },
+    {
+      "creditos_totales": 18,
+      "cumple": true,
+      "id": 10,
+      "pares": [
+        {
+          "curso": "CI0202",
+          "grupo": 1
+        },
+        {
+          "curso": "EL2113",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2104",
+          "grupo": 6
+        },
+        {
+          "curso": "MA2105",
+          "grupo": 1
+        },
+        {
+          "curso": "CS2303",
+          "grupo": 3
+        },
+        {
+          "curso": "CI3203",
+          "grupo": 1
+        }
+      ],
+      "razon": null
+    },
+    {
+      "creditos_totales": 18,
+      "cumple": true,
+      "id": 11,
+      "pares": [
+        {
+          "curso": "CI0202",
+          "grupo": 1
+        },
+        {
+          "curso": "EL2113",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2104",
+          "grupo": 6
+        },
+        {
+          "curso": "MA2105",
+          "grupo": 1
+        },
+        {
+          "curso": "CS2303",
+          "grupo": 4
+        },
+        {
+          "curso": "CI3203",
+          "grupo": 1
+        }
+      ],
+      "razon": null
+    },
+    {
+      "creditos_totales": 18,
+      "cumple": true,
+      "id": 12,
+      "pares": [
+        {
+          "curso": "CI0202",
+          "grupo": 1
+        },
+        {
+          "curso": "EL2113",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2104",
+          "grupo": 6
+        },
+        {
+          "curso": "MA2105",
+          "grupo": 2
+        },
+        {
+          "curso": "CS2303",
+          "grupo": 2
+        },
+        {
+          "curso": "CI3203",
+          "grupo": 1
+        }
+      ],
+      "razon": null
+    },
+    {
+      "creditos_totales": 18,
+      "cumple": true,
+      "id": 13,
+      "pares": [
+        {
+          "curso": "CI0202",
+          "grupo": 1
+        },
+        {
+          "curso": "EL2113",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2104",
+          "grupo": 6
+        },
+        {
+          "curso": "MA2105",
+          "grupo": 2
+        },
+        {
+          "curso": "CS2303",
+          "grupo": 3
+        },
+        {
+          "curso": "CI3203",
+          "grupo": 1
+        }
+      ],
+      "razon": null
+    },
+    {
+      "creditos_totales": 18,
+      "cumple": true,
+      "id": 14,
+      "pares": [
+        {
+          "curso": "CI0202",
+          "grupo": 1
+        },
+        {
+          "curso": "EL2113",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2104",
+          "grupo": 6
+        },
+        {
+          "curso": "MA2105",
+          "grupo": 2
+        },
+        {
+          "curso": "CS2303",
+          "grupo": 4
+        },
+        {
+          "curso": "CI3203",
+          "grupo": 1
+        }
+      ],
+      "razon": null
+    },
+    {
+      "creditos_totales": 18,
+      "cumple": true,
+      "id": 15,
+      "pares": [
+        {
+          "curso": "CI0202",
+          "grupo": 1
+        },
+        {
+          "curso": "EL2113",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2104",
+          "grupo": 6
+        },
+        {
+          "curso": "MA2105",
+          "grupo": 3
+        },
+        {
+          "curso": "CS2303",
+          "grupo": 2
+        },
+        {
+          "curso": "CI3203",
+          "grupo": 1
+        }
+      ],
+      "razon": null
+    },
+    {
+      "creditos_totales": 18,
+      "cumple": true,
+      "id": 16,
+      "pares": [
+        {
+          "curso": "CI0202",
+          "grupo": 1
+        },
+        {
+          "curso": "EL2113",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2104",
+          "grupo": 6
+        },
+        {
+          "curso": "MA2105",
+          "grupo": 3
+        },
+        {
+          "curso": "CS2303",
+          "grupo": 3
+        },
+        {
+          "curso": "CI3203",
+          "grupo": 2
+        }
+      ],
+      "razon": null
+    },
+    {
+      "creditos_totales": 18,
+      "cumple": true,
+      "id": 17,
+      "pares": [
+        {
+          "curso": "CI0202",
+          "grupo": 1
+        },
+        {
+          "curso": "EL2113",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2104",
+          "grupo": 6
+        },
+        {
+          "curso": "MA2105",
+          "grupo": 3
+        },
+        {
+          "curso": "CS2303",
+          "grupo": 4
+        },
+        {
+          "curso": "CI3203",
+          "grupo": 1
+        }
+      ],
+      "razon": null
+    },
+    {
+      "creditos_totales": 18,
+      "cumple": true,
+      "id": 18,
+      "pares": [
+        {
+          "curso": "CI0202",
+          "grupo": 1
+        },
+        {
+          "curso": "EL2113",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2104",
+          "grupo": 6
+        },
+        {
+          "curso": "MA2105",
+          "grupo": 4
+        },
+        {
+          "curso": "CS2303",
+          "grupo": 3
+        },
+        {
+          "curso": "CI3203",
+          "grupo": 1
+        }
+      ],
+      "razon": null
+    },
+    {
+      "creditos_totales": 18,
+      "cumple": true,
+      "id": 19,
+      "pares": [
+        {
+          "curso": "CI0202",
+          "grupo": 1
+        },
+        {
+          "curso": "EL2113",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2104",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2105",
+          "grupo": 1
+        },
+        {
+          "curso": "CS2303",
+          "grupo": 2
+        },
+        {
+          "curso": "CI3203",
+          "grupo": 1
+        }
+      ],
+      "razon": null
+    },
+    {
+      "creditos_totales": 18,
+      "cumple": true,
+      "id": 20,
+      "pares": [
+        {
+          "curso": "CI0202",
+          "grupo": 1
+        },
+        {
+          "curso": "EL2113",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2104",
+          "grupo": 4
+        },
+        {
+          "curso": "MA2105",
+          "grupo": 1
+        },
+        {
+          "curso": "CS2303",
+          "grupo": 3
+        },
+        {
+          "curso": "CI3203",
+          "grupo": 1
+        }
+      ],
+      "razon": null
+    }
+  ]
+}

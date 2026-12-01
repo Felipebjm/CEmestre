@@ -23,8 +23,9 @@
     <None Include="..\data\contracts\catalogo_salido.json"
           Link="TestData\catalogo_salido.json"
           CopyToOutputDirectory="PreserveNewest" />
-    <None Include="..\etapa-3\data\resultados.json"
-          Link="TestData\resultados.json"
+    <!-- Archivo de prueba fijo, no el resultado real de Prolog, para que las pruebas
+         no cambien cada vez que se vuelven a correr las etapas. -->
+    <None Update="TestData\resultados.json"
           CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
